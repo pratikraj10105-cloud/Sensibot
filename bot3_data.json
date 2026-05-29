@@ -1,0 +1,96 @@
+{
+    "users": {
+        "6859793726": {
+            "step": "start",
+            "token": "",
+            "verified": false,
+            "wrong": 0,
+            "device": "",
+            "ram": "",
+            "storage": "",
+            "hz": ""
+        },
+        "8635144585": {
+            "step": "start",
+            "token": "",
+            "verified": false,
+            "wrong": 0,
+            "device": "",
+            "ram": "",
+            "storage": "",
+            "hz": ""
+        },
+        "7036024212": {
+            "step": "start",
+            "token": "",
+            "verified": false,
+            "wrong": 0,
+            "device": "",
+            "ram": "",
+            "storage": "",
+            "hz": ""
+        }
+    },
+    "tokens": {
+        "83M61EEFEEOBKPQDYG": {
+            "used": true,
+            "owner": "6859793726",
+            "created": "2026-05-18 14:53:02.316069",
+            "expiry_time": "2026-05-19T14:53:10.821478"
+        },
+        "3T4X1MJOC6GK8OGAA4": {
+            "used": false,
+            "owner": "6859793726",
+            "created": "2026-05-18 14:55:53.101679",
+            "expiry_time": "2026-05-19T14:56:01.125258"
+        },
+        "6LVH9EH4QP4GC3CB0U": {
+            "used": true,
+            "owner": "6859793726",
+            "created": "2026-05-18 15:30:09.444659",
+            "expiry_time": "2026-05-19T15:30:14.261308"
+        },
+        "A998ZFWPVY9QCBOQIS": {
+            "used": true,
+            "owner": "6859793726",
+            "created": "2026-05-18 16:58:39.843923",
+            "expiry_time": "2026-05-19T16:58:51.536111"
+        },
+        "H0YIRO3ZJ9S2ZPP4FL": {
+            "used": true,
+            "owner": "6859793726",
+            "created": "2026-05-18 17:18:45.974440",
+            "expiry_time": "2026-05-19T17:18:50.501630"
+        },
+        "Y4Q94Y8C9IQ08CYEUF": {
+            "used": true,
+            "owner": "6859793726",
+            "created": "2026-05-18 17:33:35.440919",
+            "expiry_time": "2026-05-19T17:34:20.374528"
+        },
+        "IR5YLRK684AWNEDF2V": {
+            "used": true,
+            "owner": "6859793726",
+            "created": "2026-05-20 13:02:01.741586",
+            "expiry_time": "2026-05-21T13:02:06.121033"
+        },
+        "UKNQ6IFN93ZQUOCSVN": {
+            "used": false,
+            "owner": "6859793726",
+            "created": "2026-05-20 18:09:45.084764",
+            "expiry_time": "2026-05-21T18:19:11.917646"
+        },
+        "DKLLR00GEOHMK5G8QZ": {
+            "used": true,
+            "owner": "7036024212",
+            "created": "2026-05-20 23:03:17.712878",
+            "expiry_time": "2026-05-21T23:04:21.788279"
+        },
+        "OM3R4IBE8R9FRYVW1U": {
+            "used": true,
+            "owner": "6859793726",
+            "created": "2026-05-29 18:45:26.075625",
+            "expiry_time": "2026-05-30T18:45:35.011848"
+        }
+    }
+}

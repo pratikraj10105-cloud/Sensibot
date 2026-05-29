@@ -1,0 +1,858 @@
+💎 𝗕𝗢𝗧 𝗥𝗨𝗡𝗡𝗜𝗡𝗚 😈
+💎 𝗕𝗢𝗧 𝗥𝗨𝗡𝗡𝗜𝗡𝗚 😈
+ion timed out, forcibly ignoring cleanup
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 103] Software caused connection abort
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 104] Connection reset by peer
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Automatic reconnection failed 5 time(s)
+Unhandled exception from keepalive_handle after cancelling <class '_asyncio.Task'> (<Task finished name='Task-7' coro=<UpdateMethods._keepalive_loop() done, defined at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py:516> exception=OperationalError('database is locked')>)
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/helpers.py", line 176, in _cancel
+    await task
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 552, in _keepalive_loop
+    await self._save_states_and_entities()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 709, in _save_states_and_entities
+    self.session.process_entities(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        types.contacts.ResolvedPeer(None, [types.InputPeerUser(0, self._mb_entity_cache.self_id)], [])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 318, in process_entities
+    c.executemany(
+    ~~~~~~~~~~~~~^
+        'insert or replace into entities values (?,?,?,?,?,?)', rows)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Unhandled exception from keepalive_handle after cancelling <class '_asyncio.Task'> (<Task finished name='Task-7' coro=<UpdateMethods._keepalive_loop() done, defined at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py:516> exception=OperationalError('database is locked')>)
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 105, in run_until_disconnected
+    return self.loop.run_until_complete(self._run_until_disconnected())
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 45, in _run_until_disconnected
+    result = await self.disconnected
+             ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionError: Connection to Telegram failed 5 time(s)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/helpers.py", line 176, in _cancel
+    await task
+sqlite3.OperationalError: database is locked
+💎 𝗕𝗢𝗧 𝗥𝗨𝗡𝗡𝗜𝗡𝗚 😈
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 482, in <module>
+    client.run_until_disconnected()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 105, in run_until_disconnected
+    return self.loop.run_until_complete(self._run_until_disconnected())
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 45, in _run_until_disconnected
+    result = await self.disconnected
+             ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 571, in connect
+    self.session.auth_key = self._sender.auth_key
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 191, in auth_key
+    self._update_session_table()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 210, in _update_session_table
+    c.execute('delete from sessions')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:470> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:513> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Connection._recv_loop at 0x6f33873ae0>
+RuntimeError: coroutine ignored GeneratorExit
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 571, in connect
+    self.session.auth_key = self._sender.auth_key
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 191, in auth_key
+    self._update_session_table()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 210, in _update_session_table
+    c.execute('delete from sessions')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:470> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:513> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Connection._recv_loop at 0x703bc83ae0>
+RuntimeError: coroutine ignored GeneratorExit
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 571, in connect
+    self.session.auth_key = self._sender.auth_key
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 191, in auth_key
+    self._update_session_table()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 210, in _update_session_table
+    c.execute('delete from sessions')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:470> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:513> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Connection._recv_loop at 0x76df12bae0>
+RuntimeError: coroutine ignored GeneratorExit
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 571, in connect
+    self.session.auth_key = self._sender.auth_key
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 191, in auth_key
+    self._update_session_table()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 210, in _update_session_table
+    c.execute('delete from sessions')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:470> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:513> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Connection._recv_loop at 0x70acb33ae0>
+RuntimeError: coroutine ignored GeneratorExit
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 571, in connect
+    self.session.auth_key = self._sender.auth_key
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 191, in auth_key
+    self._update_session_table()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 210, in _update_session_table
+    c.execute('delete from sessions')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:470> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:513> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Connection._recv_loop at 0x7b04d37ae0>
+RuntimeError: coroutine ignored GeneratorExit
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 571, in connect
+    self.session.auth_key = self._sender.auth_key
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 191, in auth_key
+    self._update_session_table()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 210, in _update_session_table
+    c.execute('delete from sessions')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<MTProtoSender._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:470> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<MTProtoSender._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py:513> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-2' coro=<Connection._send_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:322> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Connection._recv_loop() running at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/connection/connection.py:341> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Connection._recv_loop at 0x721672fae0>
+RuntimeError: coroutine ignored GeneratorExit
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Automatic reconnection failed 5 time(s)
+💎 𝗕𝗢𝗧 𝗥𝗨𝗡𝗡𝗜𝗡𝗚 😈
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 482, in <module>
+    client.run_until_disconnected()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 105, in run_until_disconnected
+    return self.loop.run_until_complete(self._run_until_disconnected())
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 521, in _keepalive_loop
+    await asyncio.wait_for(
+        self.disconnected, timeout=60
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 6 at connecting failed: OSError: [Errno 101] Network is unreachable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 73, in <module>
+    ).start(bot_token=bot_token)
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 128, in start
+    else self.loop.run_until_complete(coro)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/auth.py", line 135, in _start
+    await self.connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 560, in connect
+    if not await self._sender.connect(self._connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )):
+    ^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 133, in connect
+    await self._connect()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/network/mtprotosender.py", line 266, in _connect
+    raise ConnectionError('Connection to Telegram failed {} time(s)'.format(self._retries))
+ConnectionError: Connection to Telegram failed 5 time(s)
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Server closed the connection: [Errno 103] Software caused connection abort
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Server closed the connection: [Errno 103] Software caused connection abort
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Attempt 1 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 2 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 3 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 4 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 5 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 6 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 1 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 2 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Attempt 3 at connecting failed: OSError: [Errno 113] Connect call failed ('91.108.56.180', 443)
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Server closed the connection: [Errno 103] Software caused connection abort
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Cannot get difference since the account is likely misusing the session: database is locked
+Task exception was never retrieved
+future: <Task finished name='Task-141' coro=<TelegramBaseClient._disconnect_coro() done, defined at /data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py:724> exception=OperationalError('database is locked')>
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 754, in _disconnect_coro
+    await self._save_states_and_entities()
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/telegrambaseclient.py", line 709, in _save_states_and_entities
+    self.session.process_entities(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        types.contacts.ResolvedPeer(None, [types.InputPeerUser(0, self._mb_entity_cache.self_id)], [])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 318, in process_entities
+    c.executemany(
+    ~~~~~~~~~~~~~^
+        'insert or replace into entities values (?,?,?,?,?,?)', rows)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+💎 𝗕𝗢𝗧 𝗥𝗨𝗡𝗡𝗜𝗡𝗚 😈
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/sensibot/bot1.py", line 482, in <module>
+    client.run_until_disconnected()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 105, in run_until_disconnected
+    return self.loop.run_until_complete(self._run_until_disconnected())
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 47, in _run_until_disconnected
+    raise self._updates_error
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/updates.py", line 317, in _update_loop
+    diff = await self(get_diff)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/client/users.py", line 93, in _call
+    await utils.maybe_async(self.session.process_entities(result))
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telethon/sessions/sqlite.py", line 318, in process_entities
+    c.executemany(
+    ~~~~~~~~~~~~~^
+        'insert or replace into entities values (?,?,?,?,?,?)', rows)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 3 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 4 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 5 at connecting failed: OSError: [Errno 101] Network is unreachable
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: OSError: [Errno 101] Network is unreachable
+Attempt 2 at connecting failed: OSError: [Errno 101] Network is unreachable
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 103] Software caused connection abort
+Attempt 1 at connecting failed: ConnectionAbortedError: [Errno 103] Connect call failed ('91.108.56.180', 443)
+Server closed the connection: 0 bytes read on a total of 8 expected bytes
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
+Server closed the connection: [Errno 104] Connection reset by peer
+Error executing high-level request after reconnect: <class 'sqlite3.OperationalError'>: database is locked
